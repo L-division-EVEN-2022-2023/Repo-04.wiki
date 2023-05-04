@@ -12,25 +12,25 @@
 *    **Name: Prerana Sunil Dongare**
 *      Roll NO:1222   
 *      USN:01FE22BCS179
-*      Phone NO:
+*      Phone NO:8762189768
 
 (3)
 
-* **Name: Hanumanth Maruti Hatti **
+* **Name: Hanumanth Maruti Hatti**
 *      Roll NO:1263
 *      USN:01FE22BEE025
-*      Phone NO:
+*      Phone NO:9900211799
 
 (4)
   
-* ** Name: Sabha K Gurikar **
+* **Name: Sabha K Gurikar**
 *      Roll NO:1245
 *      USN:01FE22BEI029
-*      Phone NO:
+*      Phone NO:9880014322
 
 (5)  
 
-*  ** Name: Amit M Hiremath **
+*  **Name: Amit M Hiremath**
 *      Roll NO:1246
 *      USN:01FE22BEI030
-*      Phone NO:
+*      Phone NO:7829104015
