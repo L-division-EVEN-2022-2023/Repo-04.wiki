@@ -15,18 +15,21 @@
 *      Phone NO:
 
 (3)
+
 * **Name: Hanumanth Maruti Hatti **
 *      Roll NO:1263
 *      USN:01FE22BEE025
 *      Phone NO:
 
-(4)  
+(4)
+  
 * ** Name: Sabha K Gurikar **
 *      Roll NO:1245
 *      USN:01FE22BEI029
 *      Phone NO:
 
 (5)  
+
 *  ** Name: Amit M Hiremath **
 *      Roll NO:1246
 *      USN:01FE22BEI030
