@@ -14,16 +14,14 @@
 *      USN:01FE22BCS179
 *      Phone NO:
 
-***
-
 (3)
-*     **Name: Hanumanth Maruti Hatti **
+* **Name: Hanumanth Maruti Hatti **
 *      Roll NO:1263
 *      USN:01FE22BEE025
 *      Phone NO:
 
 (4)  
-*   ** Name: Sabha K Gurikar **
+* ** Name: Sabha K Gurikar **
 *      Roll NO:1245
 *      USN:01FE22BEI029
 *      Phone NO:
