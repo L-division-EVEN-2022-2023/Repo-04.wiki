@@ -15,7 +15,7 @@
 *      Phone NO:
 
 (3)
-*   **Name: Hanumanth Maruti Hatti **
+*     **Name: Hanumanth Maruti Hatti **
 *      Roll NO:1263
 *      USN:01FE22BEE025
 *      Phone NO:
